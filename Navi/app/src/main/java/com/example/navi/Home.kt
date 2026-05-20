@@ -36,10 +36,10 @@ fun Home(navController: NavController, modifier: Modifier = Modifier){
 //            Text("Go to Settings")
 //        }
 
-        Button(onClick = {
-            navController.navigate(Screen.Profile.route)
-        }) {
-            Text("Go to Profile")
-        }
+//        Button(onClick = {
+//            navController.navigate(Screen.Profile.route)
+//        }) {
+//            Text("Go to Profile")
+//        }
     }
 }
