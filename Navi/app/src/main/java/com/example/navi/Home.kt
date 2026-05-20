@@ -30,11 +30,11 @@ fun Home(navController: NavController, modifier: Modifier = Modifier){
             fontWeight = FontWeight.ExtraBold
         )
 
-        Button(onClick = {
-            navController.navigate(Screen.Settings.route)
-        }) {
-            Text("Go to Settings")
-        }
+//        Button(onClick = {
+//            navController.navigate(Screen.Settings.route)
+//        }) {
+//            Text("Go to Settings")
+//        }
 
         Button(onClick = {
             navController.navigate(Screen.Profile.route)
